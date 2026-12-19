@@ -32,8 +32,9 @@ AI Product Architect and AI UX designer working across AI product design, UX for
 | [Veil](https://github.com/nibir404/Veil) | A psychological thriller game set in near-future Bangladesh. Three.js vertical slice and a full design bible |
 | [DGIX](https://github.com/nibir404/DGIX) | Daffodil Global Innovation Exchange: verified software from Bangladesh matched to buyers in the USA and GCC, with Buyer, Seller and Staff portals. [Live](https://dgix-rho.vercel.app) |
 | [EverMind](https://github.com/nibir404/evermind) | An executive digital twin that thinks like you and never acts without you: sourced answers, drafts for approval, a full audit trail. [Live](https://evermind-tau.vercel.app) |
+| [Poridhi](https://github.com/nibir404/Poridhi) | A hands-on learning platform where every lab runs on a real Linux machine, with AI exams and AI interviews. [Live](https://poridhi-six.vercel.app) |
 | [Feluda](https://github.com/nibir404/Feluda) | Marketing site for Puku's AI code reviewer and agentic pentester, built on the Puku design system. [Live](https://feluda-ten.vercel.app) |
-| [SentinelReviewAI](https://github.com/nibir404/SentinelReviewAI) | AI code review experiment |
+| [SentinelReviewAI](https://github.com/nibir404/SentinelReviewAI) | AI code review for pull requests across GitHub, GitLab and Bitbucket: security, performance and quality checks |
 
 More case studies, with the thinking behind them, at **[nibirimtiaz.me/work](https://www.nibirimtiaz.me/work)**.
 
