@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://www.nibirimtiaz.me"><img src="https://img.shields.io/badge/nibirimtiaz.me-141414?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" height="28"></a>
-  <a href="https://www.linkedin.com/in/nibirimtiaz/"><img src="https://img.shields.io/badge/LinkedIn-141414?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="28"></a>
+  <a href="https://www.linkedin.com/in/nibirimtiaz/"><img src="https://img.shields.io/badge/LinkedIn-141414?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAyLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDJ2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NTAgMy4zNy0xLjg1IDMuNiAwIDQuMjcgMi4zNyA0LjI3IDUuNDZ2Ni4yOHpNNS4zNCA3LjQzYTIuMDYgMi4wNiAwIDEgMSAwLTQuMTMgMi4wNiAyLjA2IDAgMCAxIDAgNC4xM3pNNy4xMiAyMC40NUgzLjU2VjloMy41NnYxMS40NXpNMjIuMjIgMEgxLjc3Qy43OSAwIDAgLjc3IDAgMS43MzB2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4%3D&logoColor=white" alt="LinkedIn" height="28"></a>
   <a href="https://www.youtube.com/@HowTechMoves"><img src="https://img.shields.io/badge/YouTube-141414?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" height="28"></a>
   <a href="https://dribbble.com/Nick_404"><img src="https://img.shields.io/badge/Dribbble-141414?style=for-the-badge&logo=dribbble&logoColor=white" alt="Dribbble" height="28"></a>
   <a href="https://www.behance.net/Nibir_Imtiaz"><img src="https://img.shields.io/badge/Behance-141414?style=for-the-badge&logo=behance&logoColor=white" alt="Behance" height="28"></a>
@@ -55,8 +55,10 @@ My own site is the testbed. Everything on it runs in production, every day.
 ### Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,python,tailwind,threejs,vercel,docker,figma,framer&perline=11" alt="TypeScript, React, Next.js, Node, Python, Tailwind, Three.js, Vercel, Docker, Figma, Framer">
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,python,tailwind,threejs,vercel,docker,figma&perline=10" alt="TypeScript, React, Next.js, Node, Python, Tailwind, Three.js, Vercel, Docker, Figma">
 </p>
+
+<a href="https://www.framer.com"><img src="https://img.shields.io/badge/Framer-141414?style=for-the-badge&logo=framer&logoColor=white" alt="Framer" height="28"></a>
 
 <sub>Plus LLM APIs, tool use and agent orchestration.</sub>
 
