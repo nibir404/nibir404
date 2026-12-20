@@ -18,20 +18,31 @@ I work on the layer between models and people: **agents that take real actions, 
 - **Human and AI interaction.** Making model behaviour legible: sourced answers, visible reasoning, full audit trails, reversible actions.
 - **Design systems at scale.** One system, fourteen AI products, from a terminal agent to a mobile companion.
 
-### Selected work
+### Products I lead
+
+<table>
+<tr><td width="34%"><b><a href="https://puku-silk.vercel.app">Puku</a></b><br><sub>Product and design lead · <a href="https://puku-silk.vercel.app">live</a></sub></td>
+<td>Fourteen AI products on one design system: terminal agent, IDE, browser extension and mobile companion.</td></tr>
+<tr><td width="34%"><b><a href="https://github.com/nibir404/Feluda">Feluda</a></b><br><sub>Puku · TypeScript, Python · <a href="https://feluda-ten.vercel.app">live</a></sub></td>
+<td>Puku's AI code reviewer and agentic pentester.</td></tr>
+<tr><td width="34%"><b><a href="https://poridhi-six.vercel.app">Poridhi</a></b><br><sub>Product and design · <a href="https://poridhi-six.vercel.app">live</a></sub></td>
+<td>A hands-on learning platform where every lab runs on a real Linux machine, with AI exams, AI interviews and a Puku AI editor.</td></tr>
+<tr><td width="34%"><b><a href="https://biscuit.nibirimtiaz.me">Biscuit</a></b><br><sub>Founder · <a href="https://biscuit.nibirimtiaz.me">live</a></sub></td>
+<td>One chat that runs a crew of AI specialists. They work on their own computer and ask before anything ships.</td></tr>
+<tr><td width="34%"><b><a href="https://growvixbd.com/">Growvix</a></b><br><sub>Co-founder · <a href="https://growvixbd.com/">live</a></sub></td>
+<td>An AI-first product studio in Dhaka. Websites, SaaS, custom software and mobile apps for startups worldwide, 50+ products shipped since 2021.</td></tr>
+</table>
+
+### Selected projects
 
 <table>
 <tr><td width="34%"><b><a href="https://github.com/nibir404/evermind">EverMind</a></b><br><sub>TypeScript · <a href="https://evermind-tau.vercel.app">live</a></sub></td>
 <td>An executive digital twin. It answers in your voice with sources, drafts for your approval, and never acts alone. Every step lands in an audit trail.</td></tr>
-<tr><td><b><a href="https://github.com/nibir404/SentinelReviewAI">SentinelReviewAI</a></b><br><sub>TypeScript</sub></td>
-<td>LLM code review for pull requests across GitHub, GitLab and Bitbucket. Security, performance and quality checks with actionable fixes.</td></tr>
-<tr><td><b><a href="https://github.com/nibir404/Feluda">Feluda</a></b><br><sub>TypeScript, Python · <a href="https://feluda-ten.vercel.app">live</a></sub></td>
-<td>Puku's AI code reviewer and agentic pentester.</td></tr>
-<tr><td><b><a href="https://github.com/nibir404/puku-landing">Puku</a></b><br><sub>TypeScript · <a href="https://puku-silk.vercel.app">live</a></sub></td>
-<td>Product and design lead. Fourteen AI products on one design system: terminal agent, IDE, browser extension, mobile companion.</td></tr>
-<tr><td><b><a href="https://github.com/nibir404/DGIX">DGIX</a></b><br><sub>TypeScript, Docker · <a href="https://dgix-rho.vercel.app">live</a></sub></td>
+<tr><td width="34%"><b><a href="https://github.com/nibir404/DGIX">DGIX</a></b><br><sub>TypeScript, Docker · <a href="https://dgix-rho.vercel.app">live</a></sub></td>
 <td>A marketplace matching verified software from Bangladesh to buyers in the USA and GCC. Three role-based portals.</td></tr>
-<tr><td><b><a href="https://github.com/nibir404/Veil">Veil</a></b><br><sub>Three.js</sub></td>
+<tr><td width="34%"><b><a href="https://github.com/nibir404/SentinelReviewAI">SentinelReviewAI</a></b><br><sub>TypeScript</sub></td>
+<td>LLM code review for pull requests across GitHub, GitLab and Bitbucket. Security, performance and quality checks with actionable fixes.</td></tr>
+<tr><td width="34%"><b><a href="https://github.com/nibir404/Veil">Veil</a></b><br><sub>Three.js</sub></td>
 <td>A psychological thriller game set in near-future Bangladesh. Playable WebGL vertical slice and a full design bible.</td></tr>
 </table>
 
