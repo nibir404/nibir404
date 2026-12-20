@@ -1,11 +1,11 @@
 <a href="https://www.nibirimtiaz.me"><img src="assets/header.svg" alt="Nibir Imtiaz, AI Product Architect. I design agents that do real work." width="100%"></a>
 
 <p align="center">
-  <a href="https://www.nibirimtiaz.me"><b>nibirimtiaz.me</b></a> ·
-  <a href="https://www.linkedin.com/in/nibirimtiaz/">LinkedIn</a> ·
-  <a href="https://www.youtube.com/@HowTechMoves">YouTube</a> ·
-  <a href="https://dribbble.com/Nick_404">Dribbble</a> ·
-  <a href="https://www.behance.net/Nibir_Imtiaz">Behance</a>
+  <a href="https://www.nibirimtiaz.me"><img src="https://img.shields.io/badge/nibirimtiaz.me-141414?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" height="28"></a>
+  <a href="https://www.linkedin.com/in/nibirimtiaz/"><img src="https://img.shields.io/badge/LinkedIn-141414?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="28"></a>
+  <a href="https://www.youtube.com/@HowTechMoves"><img src="https://img.shields.io/badge/YouTube-141414?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" height="28"></a>
+  <a href="https://dribbble.com/Nick_404"><img src="https://img.shields.io/badge/Dribbble-141414?style=for-the-badge&logo=dribbble&logoColor=white" alt="Dribbble" height="28"></a>
+  <a href="https://www.behance.net/Nibir_Imtiaz"><img src="https://img.shields.io/badge/Behance-141414?style=for-the-badge&logo=behance&logoColor=white" alt="Behance" height="28"></a>
 </p>
 
 ---
@@ -54,7 +54,11 @@ My own site is the testbed. Everything on it runs in production, every day.
 
 ### Stack
 
-`TypeScript` `React` `Next.js` `Node` `Python` `Tailwind` `Three.js` `Vercel` `Figma` `Framer` · LLM APIs, tool use, agent orchestration
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,python,tailwind,threejs,vercel,docker,figma,framer&perline=11" alt="TypeScript, React, Next.js, Node, Python, Tailwind, Three.js, Vercel, Docker, Figma, Framer">
+</p>
+
+<sub>Plus LLM APIs, tool use and agent orchestration.</sub>
 
 ---
 
