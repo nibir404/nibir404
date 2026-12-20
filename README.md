@@ -39,7 +39,7 @@ I work on the layer between models and people: **agents that take real actions, 
 
 My own site is the testbed. Everything on it runs in production, every day.
 
-| | |
+| Area | What runs |
 |---|---|
 | **Crew** | An in-house agent crew that researches, writes, translates and runs outreach on a daily schedule, behind a human review queue |
 | **Studio** | An automated pipeline that researches, scripts, animates and publishes three YouTube videos a week |
