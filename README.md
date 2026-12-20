@@ -1,9 +1,6 @@
-<h1 align="center">Imtiaz Ahmed (Nibir Imtiaz)</h1>
+<a href="https://www.nibirimtiaz.me"><img src="assets/header.svg" alt="Nibir Imtiaz, AI Product Architect. I design agents that do real work." width="100%"></a>
 
-<p align="center">
-  <b>AI Product Architect</b><br>
-  I design and build AI-native products: agents that do real work, interfaces people trust, and the systems behind them.
-</p>
+<p align="center"><sub>Imtiaz Ahmed (Nibir Imtiaz) · Dhaka, Bangladesh · working with teams worldwide</sub></p>
 
 <p align="center">
   <a href="https://www.nibirimtiaz.me"><img src="https://img.shields.io/badge/Portfolio-nibirimtiaz.me-000000?style=flat-square" alt="Portfolio"></a>
@@ -38,6 +35,16 @@ AI Product Architect and AI UX designer working across AI product design, UX for
 
 More case studies, with the thinking behind them, at **[nibirimtiaz.me/work](https://www.nibirimtiaz.me/work)**.
 
+### Right now
+
+```txt
+status      open to AI product, design leadership and consulting work
+building    Biscuit, a crew of AI specialists in one chat
+making      short animated films for How Tech Moves
+selling     Framer templates at nibirimtiaz.me/templates
+ask me      why agents should ask before they act
+```
+
 ### How I work
 
 - **Design and code in one loop.** Figma for thinking, TypeScript and React for shipping.
@@ -55,6 +62,17 @@ More case studies, with the thinking behind them, at **[nibirimtiaz.me/work](htt
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+<details>
+<summary><b>Three things you would not guess</b></summary>
+
+<br>
+
+- I am writing a psychological thriller game, [Veil](https://github.com/nibir404/Veil), set in near-future Dhaka.
+- My portfolio has its own AI crew that writes, researches and runs outreach while I sleep.
+- Every video on my channel is planned, scripted and cut by a pipeline I built.
+
+</details>
 
 ### Let's talk
 

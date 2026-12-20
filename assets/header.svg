@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" role="img" aria-label="Nibir Imtiaz, AI Product Architect">
+  <style>
+    :root { --bg:#ffffff; --fg:#0a0a0a; --mute:#737373; --line:#e5e5e5; }
+    @media (prefers-color-scheme: dark) { :root { --bg:#0a0a0a; --fg:#fafafa; --mute:#a3a3a3; --line:#262626; } }
+    .win { fill:var(--bg); stroke:var(--line); }
+    .bar { fill:var(--line); }
+    .dot { fill:var(--mute); opacity:.5; }
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill:var(--fg); }
+    .mute { fill:var(--mute); }
+    .big { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-weight:700; font-size:44px; letter-spacing:-1.5px; }
+    .l { animation: in .4s ease-out backwards; }
+    .l1 { animation-delay:.2s } .l2 { animation-delay:1.1s } .l3 { animation-delay:1.7s }
+    .l4 { animation-delay:2.3s } .l5 { animation-delay:2.9s } .l6 { animation-delay:3.5s }
+    @keyframes in { from { opacity:0; transform:translateY(6px) } to { opacity:1; transform:none } }
+    .type { animation: type .8s steps(14) .3s backwards; }
+    @keyframes type { from { clip-path: inset(0 100% 0 0) } to { clip-path: inset(0 0 0 0) } }
+    .cur { fill:var(--fg); animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity:0 } }
+    @media (prefers-reduced-motion: reduce) { .l,.type { animation:none; opacity:1; clip-path:none } .cur { animation:none } }
+  </style>
+  <rect class="win" x="1" y="1" width="878" height="298" rx="14"/>
+  <path class="bar" d="M1 15a14 14 0 0 1 14-14h850a14 14 0 0 1 14 14v21H1z"/>
+  <circle class="dot" cx="24" cy="19" r="5"/><circle class="dot" cx="42" cy="19" r="5"/><circle class="dot" cx="60" cy="19" r="5"/>
+  <text x="440" y="23" text-anchor="middle" font-size="12" class="mute">nibir@dhaka: ~</text>
+
+  <text x="32" y="72" font-size="15"><tspan class="mute">$ </tspan><tspan class="type">whoami --short</tspan></text>
+  <text x="32" y="128" class="big l l2">Nibir Imtiaz</text>
+  <text x="32" y="162" font-size="16" class="l l3">AI Product Architect. I design agents that do real work.</text>
+  <text x="32" y="204" font-size="14" class="mute l l4">→ shipping  Puku, 14 AI products on one design system</text>
+  <text x="32" y="228" font-size="14" class="mute l l5">→ building  Biscuit, a crew of AI specialists in one chat</text>
+  <text x="32" y="252" font-size="14" class="mute l l6">→ posting   How Tech Moves on YouTube, 3 videos a week</text>
+  <rect class="cur l l6" x="32" y="266" width="9" height="16"/>
+</svg>
