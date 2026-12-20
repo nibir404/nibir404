@@ -3,11 +3,11 @@
 <p align="center"><sub>Imtiaz Ahmed (Nibir Imtiaz) · Dhaka, Bangladesh · working with teams worldwide</sub></p>
 
 <p align="center">
-  <a href="https://www.nibirimtiaz.me"><img src="https://img.shields.io/badge/Portfolio-nibirimtiaz.me-000000?style=flat-square" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/nibirimtiaz/"><img src="https://img.shields.io/badge/LinkedIn-nibirimtiaz-000000?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://www.behance.net/Nibir_Imtiaz"><img src="https://img.shields.io/badge/Behance-Nibir__Imtiaz-000000?style=flat-square&logo=behance&logoColor=white" alt="Behance"></a>
-  <a href="https://dribbble.com/Nick_404"><img src="https://img.shields.io/badge/Dribbble-Nick__404-000000?style=flat-square&logo=dribbble&logoColor=white" alt="Dribbble"></a>
-  <a href="https://www.youtube.com/@HowTechMoves"><img src="https://img.shields.io/badge/YouTube-How%20Tech%20Moves-000000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
+  <a href="https://www.nibirimtiaz.me"><img src="https://img.shields.io/badge/Portfolio-nibirimtiaz.me-141414?style=flat-square" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/nibirimtiaz/"><img src="https://img.shields.io/badge/LinkedIn-nibirimtiaz-141414?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.behance.net/Nibir_Imtiaz"><img src="https://img.shields.io/badge/Behance-Nibir__Imtiaz-141414?style=flat-square&logo=behance&logoColor=white" alt="Behance"></a>
+  <a href="https://dribbble.com/Nick_404"><img src="https://img.shields.io/badge/Dribbble-Nick__404-141414?style=flat-square&logo=dribbble&logoColor=white" alt="Dribbble"></a>
+  <a href="https://www.youtube.com/@HowTechMoves"><img src="https://img.shields.io/badge/YouTube-How%20Tech%20Moves-141414?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
 </p>
 
 ---
@@ -53,15 +53,15 @@ ask me      why agents should ask before they act
 
 ### Toolkit
 
-![Figma](https://img.shields.io/badge/Figma-000000?style=flat-square&logo=figma&logoColor=white)
-![Framer](https://img.shields.io/badge/Framer-000000?style=flat-square&logo=framer&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-000000?style=flat-square&logo=tailwindcss&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-141414?style=flat-square&logo=figma&logoColor=white)
+![Framer](https://img.shields.io/badge/Framer-141414?style=flat-square&logo=framer&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-141414?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-141414?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-141414?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-141414?style=flat-square&logo=tailwindcss&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-141414?style=flat-square&logo=threedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-141414?style=flat-square&logo=python&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-141414?style=flat-square&logo=vercel&logoColor=white)
 
 <details>
 <summary><b>Three things you would not guess</b></summary>
